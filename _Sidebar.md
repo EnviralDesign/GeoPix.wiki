@@ -1,4 +1,4 @@
 [Wiki Home](https://github.com/EnviralDesign/GeoPix/wiki)
 
-+ Installation / Introduction
++ Intro to GeoPix V2
   * [ Installation & Setup](https://github.com/EnviralDesign/GeoPix/wiki/Installation-&-Setup)
