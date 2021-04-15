@@ -1,6 +1,5 @@
 [![](http://www.enviral-design.com/downloads/website_images/gettingStarted1_installAndSetup.jpg)](http://www.youtube.com/watch?v=HEdTy6hLl4c "GeoPix 2.0 - Getting Started #1 - Installation & Setup")
 
-YouTube video chapters
 * 0:00 Intro
 * 0:52 Downloading via GitHub releases section
 * 1:23 Downloading most recent version via zip
