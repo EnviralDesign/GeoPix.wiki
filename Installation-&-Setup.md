@@ -1,4 +1,4 @@
-[![](http://www.enviral-design.com/downloads/website_images/gettingStarted1_installAndSetup.jpg)](http://www.youtube.com/watch?v=HEdTy6hLl4c "GeoPix 2.0 - Getting Started #1 - Installation & Setup")
+[![](http://www.enviral-design.com/downloads/website_images/gettingStarted1_installAndSetup.jpg)](https://youtu.be/HEdTy6hLl4c "GeoPix 2.0 - Getting Started #1 - Installation & Setup")
 
 * 0:00 Intro
 * 0:52 Downloading via GitHub releases section
