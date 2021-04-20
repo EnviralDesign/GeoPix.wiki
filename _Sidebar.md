@@ -3,3 +3,7 @@
 + Intro to GeoPix
   * [Installation & Setup](https://github.com/EnviralDesign/GeoPix/wiki/Installation-&-Setup)
   * [Application Interface](https://github.com/EnviralDesign/GeoPix/wiki/Application-Interface)
+  * [Attribute Panels](https://github.com/EnviralDesign/GeoPix/wiki/Attribute-Panels)
+  * [Scene Editor](https://github.com/EnviralDesign/GeoPix/wiki/Scene-Editor)
+  * [I/O Graph](https://github.com/EnviralDesign/GeoPix/wiki/I-O-Graph)
+  * [Perform Canvas](https://github.com/EnviralDesign/GeoPix/wiki/Perform-Canvas)
