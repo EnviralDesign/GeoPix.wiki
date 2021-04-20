@@ -1,4 +1,4 @@
-[![](http://www.enviral-design.com/downloads/website_images/gettingStarted2_geopixInterface.jpg)](https://www.youtube.com/watch?v=EJfRIqLBeXA "GeoPix V2 - Getting Started #2 - Application Interface")
+[![](http://www.enviral-design.com/downloads/website_images/gettingStarted2_applicationInterface.jpg)](https://www.youtube.com/watch?v=EJfRIqLBeXA "GeoPix V2 - Getting Started #2 - Application Interface")
 
 * 0:00​ Intro
 * 0:36​ Splash Screen / About
