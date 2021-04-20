@@ -2,4 +2,4 @@
 
 + Intro to GeoPix
   * [Installation & Setup](https://github.com/EnviralDesign/GeoPix/wiki/Installation-&-Setup)
-  * [GeoPix Interface](https://github.com/EnviralDesign/GeoPix/wiki/GeoPix-Interface)
+  * [Application Interface](https://github.com/EnviralDesign/GeoPix/wiki/Application-Interface)
