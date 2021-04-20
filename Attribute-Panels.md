@@ -1,4 +1,4 @@
-[![](http://www.enviral-design.com/downloads/website_images/gettingStarted1_installAndSetup.jpg)](http://www.youtube.com/watch?v=HEdTy6hLl4c "GeoPix V2 - Getting Started #3 - Attribute Panels")
+[![](http://www.enviral-design.com/downloads/website_images/gettingStarted3_attributePanels.jpg)](http://www.youtube.com/watch?v=HEdTy6hLl4c "GeoPix V2 - Getting Started #3 - Attribute Panels")
 
 * 0:00 Intro
 * 1:10 Numeric attributes
