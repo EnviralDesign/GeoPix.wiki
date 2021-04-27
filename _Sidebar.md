@@ -7,3 +7,5 @@
   * [Scene Editor](https://github.com/EnviralDesign/GeoPix/wiki/Scene-Editor)
   * [I/O Graph](https://github.com/EnviralDesign/GeoPix/wiki/I-O-Graph)
   * [Perform Canvas](https://github.com/EnviralDesign/GeoPix/wiki/Perform-Canvas)
++ Barebones Tutorials
+  * [Fixtures, Projectors, Macros & Output](https://github.com/EnviralDesign/GeoPix/wiki/Fixtures,-Projectors,-Macros-&-Output)
