@@ -9,3 +9,6 @@
   * [Perform Canvas](https://github.com/EnviralDesign/GeoPix/wiki/Perform-Canvas)
 + Barebones Tutorials
   * [Fixtures, Projectors, Macros & Output](https://github.com/EnviralDesign/GeoPix/wiki/Fixtures,-Projectors,-Macros-&-Output)
+  * [Pixel Previz from External Software](https://github.com/EnviralDesign/GeoPix/wiki/Pixel-Previz-from-External-Software)
+
+
