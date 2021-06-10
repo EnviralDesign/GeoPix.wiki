@@ -1,0 +1,1 @@
+[![](http://www.enviral-design.com/downloads/website_images/barebones_surfaceObjectsAndVideoWalls.jpg)](https://youtu.be/E4B4y-og69c "Barebones Example - Creating and Using Projector Masks")
