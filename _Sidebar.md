@@ -14,6 +14,7 @@
   * [Controlling RGBW Pixel Strips](https://github.com/EnviralDesign/GeoPix/wiki/Controlling-RGBW-Pixel-Strips)
   * [Importing Spreadsheet data](https://github.com/EnviralDesign/GeoPix/wiki/Importing-Spreadsheet-data-into-GeoPix)
   * [Creating & Using Projector Masks](https://github.com/EnviralDesign/GeoPix/wiki/Creating-and-Using-Projector-Masks)
+  * [Surface Objects & Video Walls](https://github.com/EnviralDesign/GeoPix/wiki/Surface-Objects-&-Video-Walls)
 
 + System Building
   * [Building a multi group VJ System](https://github.com/EnviralDesign/GeoPix/wiki/Building-a-multi-group-VJ-System)
