@@ -12,3 +12,11 @@
 * 8:13 Assign Video Target 1 to a display
 * 9:25 Configuring & Fine Tuning Video Output
 * 10:25 NDI and Spout Out
+
+---
+
+A quick note about creating multiple video surfaces on one video target - you can set your Surface Hull UV's to other pixel coordinates on the target, so that multiple surfaces do not overlap:
+
+![Hull UV coordinates example](http://www.enviral-design.com/downloads/website_images/uv_example_output.jpg)
+
+![Surfaces Viewport example](http://www.enviral-design.com/downloads/website_images/uv_example_viewport.PNG)
