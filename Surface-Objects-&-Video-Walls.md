@@ -18,5 +18,8 @@
 A quick note about creating multiple video surfaces on one video target - you can set your Surface Hull UV's to other pixel coordinates on the target, so that multiple surfaces do not overlap:
 
 ![Hull UV coordinates example](http://www.enviral-design.com/downloads/website_images/uv_example_output.jpg)
-
 ![Surfaces Viewport example](http://www.enviral-design.com/downloads/website_images/uv_example_viewport.PNG)
+
+If desired, you can infact overlap your surfaces but just keep in mind one will take precedence over the other, and all overlapping video surfaces will show the content of one surface in particular. Which one is chosen depends on the gpu's draw order which at the moment is somewhat randomized.
+
+This might be desirable if you have two identical video walls that should mirror the same content. In this case, you'll only need one projector, and to project on the dominant video surface (you'll have to trial and error to figure out which that is for now).
