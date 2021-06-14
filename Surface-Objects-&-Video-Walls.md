@@ -17,6 +17,8 @@
 
 An important detail about how Surface object UV's are referenced -UV coordinates are specified as positive integers, where the X/Y pair references a spot _between_ pixels, not the center of them. If specifying coordinates manually be sure to reference the below diagram so that your surface geometry has the desired width and height.
 
+![Hull UV coordinates example](http://www.enviral-design.com/downloads/website_images/pixel_coordinates_visual_explanation_.jpg)
+
 ---
 
 A quick note about creating multiple video surfaces on one video target - you can set your Surface Hull UV's to other pixel coordinates on the target, so that multiple surfaces do not overlap:
