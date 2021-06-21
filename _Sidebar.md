@@ -7,6 +7,7 @@
   * [Scene Editor](https://github.com/EnviralDesign/GeoPix/wiki/Scene-Editor)
   * [I/O Graph](https://github.com/EnviralDesign/GeoPix/wiki/I-O-Graph)
   * [Perform Canvas](https://github.com/EnviralDesign/GeoPix/wiki/Perform-Canvas)
+
 + Barebones Tutorials
   * [Fixtures, Projectors, Macros & Output](https://github.com/EnviralDesign/GeoPix/wiki/Fixtures,-Projectors,-Macros-&-Output)
   * [Pixel Previz from External Software](https://github.com/EnviralDesign/GeoPix/wiki/Pixel-Previz-from-External-Software)
@@ -16,12 +17,14 @@
   * [Creating & Using Projector Masks](https://github.com/EnviralDesign/GeoPix/wiki/Creating-and-Using-Projector-Masks)
   * [Surface Objects & Video Walls](https://github.com/EnviralDesign/GeoPix/wiki/Surface-Objects-&-Video-Walls)
 
++ Custom Fixture Editor
+  * [Overview](https://github.com/EnviralDesign/GeoPix/wiki/Custom-Fixture-Editor-Overview)
+
 + System Building
   * [Building a multi group VJ System](https://github.com/EnviralDesign/GeoPix/wiki/Building-a-multi-group-VJ-System)
+
 + Technical
   * [Optimizing the Viewport for Performance](https://github.com/EnviralDesign/GeoPix/wiki/Optimizing-the-Viewport-for-Performance)
-
-
 
 
 
