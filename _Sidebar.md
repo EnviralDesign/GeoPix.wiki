@@ -19,6 +19,7 @@
 
 + Custom Fixture Editor
   * [Overview](https://github.com/EnviralDesign/GeoPix/wiki/Custom-Fixture-Editor-Overview)
+  * [5ch ParCan](https://github.com/EnviralDesign/GeoPix/wiki/custom-fixture-editor-5ch-ParCan)
 
 + System Building
   * [Building a multi group VJ System](https://github.com/EnviralDesign/GeoPix/wiki/Building-a-multi-group-VJ-System)
