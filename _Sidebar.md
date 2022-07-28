@@ -13,6 +13,7 @@
   * [Fixtures, Projectors, Macros & Output](https://github.com/EnviralDesign/GeoPix/wiki/Fixtures,-Projectors,-Macros-&-Output)
   * [Pixel Previz from External Software](https://github.com/EnviralDesign/GeoPix/wiki/Pixel-Previz-from-External-Software)
   * [Drawing Pixels on Image Planes](https://github.com/EnviralDesign/GeoPix/wiki/Drawing-Pixels-on-Image-Planes)
+  * [Getting & Setting Fixture Data](https://github.com/EnviralDesign/GeoPix/wiki/Getting-&-Setting-Fixture-Data)
   * [Controlling RGBW Pixel Strips](https://github.com/EnviralDesign/GeoPix/wiki/Controlling-RGBW-Pixel-Strips)
   * [Visualizing RGBW Pixel Strips](https://github.com/EnviralDesign/GeoPix/wiki/Visualizing-RGBW-Pixels-in-Viewport)
   * [Importing Spreadsheet data](https://github.com/EnviralDesign/GeoPix/wiki/Importing-Spreadsheet-data-into-GeoPix)
