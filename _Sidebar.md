@@ -31,6 +31,9 @@
 + Technical
   * [Optimizing the Viewport for Performance](https://github.com/EnviralDesign/GeoPix/wiki/Optimizing-the-Viewport-for-Performance)
 
++ Development
+  * [Creating custom IO Nodes](https://github.com/EnviralDesign/GeoPix/wiki/Creating-your-own-IO-Nodes)
+
 
 
 
