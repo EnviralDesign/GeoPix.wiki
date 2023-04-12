@@ -23,3 +23,9 @@ One thing to note though, is the PxlNode expects values for output length and ch
 On the GeoPix side, this differs since GeoPix is pixel type agnostic, and does not know if you are trying to communicate with 3 channel leds, or 4 channel etc - for this reason settings you enter into GeoPix will be in terms of channels.
 
 You can take your pixelnode settings, and convert them to GeoPix friendly values by simply multiplying by 3.
+
+---
+
+For further reading and low level protocol specs for PxlNode, please read more here:
+
+https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/UDP-Pixel-Streaming-protocol
