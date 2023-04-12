@@ -30,6 +30,7 @@
 
 + Technical
   * [Optimizing the Viewport for Performance](https://github.com/EnviralDesign/GeoPix/wiki/Optimizing-the-Viewport-for-Performance)
+  * [Esp8266 PxlNode communication](https://github.com/EnviralDesign/GeoPix/wiki/Esp8266---PxlNode-communication)
 
 + Development
   * [Creating custom IO Nodes](https://github.com/EnviralDesign/GeoPix/wiki/Creating-your-own-IO-Nodes)
