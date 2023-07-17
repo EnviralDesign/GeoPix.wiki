@@ -16,6 +16,7 @@
   * [Getting & Setting Fixture Data](https://github.com/EnviralDesign/GeoPix/wiki/Getting-&-Setting-Fixture-Data)
   * [Controlling RGBW Pixel Strips](https://github.com/EnviralDesign/GeoPix/wiki/Controlling-RGBW-Pixel-Strips)
   * [Visualizing RGBW Pixel Strips](https://github.com/EnviralDesign/GeoPix/wiki/Visualizing-RGBW-Pixels-in-Viewport)
+  * [Creating Compound Fixtures](https://github.com/EnviralDesign/GeoPix/wiki/Creating-compound-fixtures-in-GeoPix)
   * [Importing Spreadsheet data](https://github.com/EnviralDesign/GeoPix/wiki/Importing-Spreadsheet-data-into-GeoPix)
   * [Creating & Using Projector Masks](https://github.com/EnviralDesign/GeoPix/wiki/Creating-and-Using-Projector-Masks)
   * [Surface Objects & Video Walls](https://github.com/EnviralDesign/GeoPix/wiki/Surface-Objects-&-Video-Walls)
