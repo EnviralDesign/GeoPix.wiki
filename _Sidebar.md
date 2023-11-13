@@ -22,6 +22,7 @@
   * [Surface Objects & Video Walls](https://github.com/EnviralDesign/GeoPix/wiki/Surface-Objects-&-Video-Walls)
   * [Coordinate Sets in GeoPix](https://github.com/EnviralDesign/GeoPix/wiki/Coordinate-Sets-in-GeoPix)
   * [Using OSC in GeoPix](https://github.com/EnviralDesign/GeoPix/wiki/Using-OSC-control-signals-in-GeoPix)
+  * [2 ways to keyframe in GeoPix](https://github.com/EnviralDesign/GeoPix/wiki/2-ways-to-keyframe-in-GeoPix)
 
 + Custom Fixture Editor
   * [Overview](https://github.com/EnviralDesign/GeoPix/wiki/Custom-Fixture-Editor-Overview)
