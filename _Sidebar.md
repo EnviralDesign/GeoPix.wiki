@@ -21,6 +21,7 @@
   * [Creating & Using Projector Masks](https://github.com/EnviralDesign/GeoPix/wiki/Creating-and-Using-Projector-Masks)
   * [Surface Objects & Video Walls](https://github.com/EnviralDesign/GeoPix/wiki/Surface-Objects-&-Video-Walls)
   * [Coordinate Sets in GeoPix](https://github.com/EnviralDesign/GeoPix/wiki/Coordinate-Sets-in-GeoPix)
+  * [Using OSC in GeoPix](https://github.com/EnviralDesign/GeoPix/wiki/Using-OSC-control-signals-in-GeoPix)
 
 + Custom Fixture Editor
   * [Overview](https://github.com/EnviralDesign/GeoPix/wiki/Custom-Fixture-Editor-Overview)
